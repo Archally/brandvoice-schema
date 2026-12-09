@@ -112,7 +112,7 @@ npm run atlas:check
 
 To validate your own files, run `npm run validate -- /path/to/my-brand/.brandvoice/v1.9 --schemas schema/v1.9`. The validator defaults to the shipped schemas and can select a matching installed schema line from the model path. The minimal model passes with one gap warning, because it has no activation plane yet.
 
-**4. Explore the worked examples:**
+**4. Explore the [worked examples](examples/README.md):**
 
 ```bash
 npm run validate:examples   # validate both examples against schema/v1.9
@@ -469,6 +469,17 @@ The commercial viewer, generators, MCP servers and `bv` CLI are separate product
 | **MCP Servers** | Structured grounding for Claude, Cursor, and other AI agents. 21 MCP tools for deterministic brand model queries |
 | **Brandvoice CLI (`bv`)** | Query, validate and navigate brand models; edit model files with validation before writing |
 
+## Semantic checks in 1.9.2
+
+The checker includes nine rules for offering audiences, competitor depth, evidence
+levels, replacement lifecycles and cycles, and active messages promoting retired
+offerings. Replacement cycles are errors by default; other new findings are warnings
+or informational. Use `npm run check -- <model-dir> --config <path>` to set individual
+rules to `error`, `warn`, `info` or `off`.
+
+Model building preserves authored entities and relationships across composed files,
+including supplementary evidence, governance outcomes and nested message pillars.
+
 ## Contributing
 
 Issues and discussions are welcome. For schema change proposals, please open an issue describing the use case before submitting a PR - schema changes affect all downstream consumers.
@@ -489,14 +500,3 @@ anyone. Whether a model is *good* and what its edges mean are modeling opinions,
 are the product. A directory in neither list is an omission, not a permission.
 
 Copyright 2026 Adam Walkowski
-
-## Semantic checks in 1.9.2
-
-The checker includes nine rules for offering audiences, competitor depth, evidence
-levels, replacement lifecycles and cycles, and active messages promoting retired
-offerings. Replacement cycles are errors by default; other new findings are warnings
-or informational. Use `npm run check -- <model-dir> --config <path>` to set individual
-rules to `error`, `warn`, `info` or `off`.
-
-Model building preserves authored entities and relationships across composed files,
-including supplementary evidence, governance outcomes and nested message pillars.

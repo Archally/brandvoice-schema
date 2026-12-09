@@ -12,6 +12,9 @@
 # job docs docs
 # job example-fitness-app examples/fitness-app/.brandvoice/v1.9
 # job example-time-management examples/time-management/.brandvoice/v1.9
+# file examples-readme examples/README.md
+# file example-fitness-app-readme examples/fitness-app/README.md
+# file example-time-management-readme examples/time-management/README.md
 # file package package.json
 # file lockfile package-lock.json
 # file readme README.md
@@ -42,6 +45,7 @@ a737d1f5880dce35e7454bb6424900265f96124b46d076364a5b44786c0e5475  docs/schema-at
 ddd80fe499cc92a92edd4308271a734c7a412fb22eded2ec4fb45ae9efde4a89  docs/schema-reference.md
 68293fc9f70675ae7571b375562dbbb1eadd63aef0445b27e05403ccf9967317  entity-query/cli.mjs
 a2e77b83e449cc9c998a7bbe9e01af29a2962282c173bc8736e4534cc397562d  entity-query/query.test.mjs
+4e35b90a89da3c15d0217385b49ea9832d97f3d99ac3d81d2958ae7fdd7d8040  example-fitness-app-readme/README.md
 a359b85f939ae7d00b4c6e74749e149122ae71e4347bb0da6da7c4d7eba65fae  example-fitness-app/activation/campaigns.activation.yaml
 b516e305b52d300c522e47b79da83a230e6a5cdefa49bfa6b4a8ebe63ff39277  example-fitness-app/activation/channels.activation.yaml
 54f322712989eee30ea0294eae6b472c6b5320d73b41ddcf57410ae2a6206980  example-fitness-app/brandvoice.yaml
@@ -54,6 +58,7 @@ d4c4409c8dae4ae4d8de4610bd9c9f6339ec1f54760be2bb8020a973d41952ac  example-fitnes
 cb02dc6eb59f93ee6b123c7c2061206a957ade8d3751881cb1484eb3dde5acb3  example-fitness-app/strategy/brand-core.strategy.yaml
 39f7fd68b5fd3f94a5a60786a7e52c8c3c85cfae6901eb93c019b1b6342e11e4  example-fitness-app/strategy/market-product.strategy.yaml
 645553b41bd6128fd1dd52758108ca407e7f0f4e4a0ca223d082037c3cbaf600  example-fitness-app/strategy/messaging.strategy.yaml
+a51d74b29144f2fb3aece24bb14df892b76d448d0b3a64701a185c475075a4ef  example-time-management-readme/README.md
 9dfa654f66d4223df7b86110e96466ad9834df876c01886a93c8d52e69a1631e  example-time-management/activation/campaigns.activation.yaml
 711791e300a06824873384849a35d2b6307c754238f5db4671658ecb79b57b5e  example-time-management/activation/channels.activation.yaml
 9cbf9fc2e6b767d6d567a39002aad237a4414f9af010f60c05531dcda9ebdea9  example-time-management/brandvoice.yaml
@@ -68,6 +73,7 @@ e44e44eca079e51b334ec675167cb82a11b875e39700c21bcdfd5e1e1fbc1e35  example-time-m
 14669a69301cc837a43d1f13536032340fe76d3e29c2e6603a1e565d60cd90ed  example-time-management/strategy/brand-core.strategy.yaml
 e834424f0fc83dbc168d428f31933ae8f5c7dff935e73fdfd99e5e725aeef084  example-time-management/strategy/market-product.strategy.yaml
 b3a2d119578b4cf3ea622b9f37f3edb1155fae6bd13d6be4a0742916537b306c  example-time-management/strategy/messaging.strategy.yaml
+cbc5e8fc24032a92fc6bcc02148f243e5ab0025966c3df65d57304d4ba25db43  examples-readme/README.md
 2c0bb3dc20ff30b51d8f58e362d38f03d8b2172dbbc4c1c4698888f412cb81b0  ignore/.gitignore
 d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c  line-endings/.gitattributes
 01550d6afe8391a72148ee7ed720cb2ac89114f154ff88999b5b5e904301e205  lockfile/package-lock.json
@@ -103,7 +109,7 @@ b241fd0696ecb573a584257341beffe333d835237c869b163cc1803264bf9227  port/run-test-
 813b22f590479a102d4ce5f576a5104e57b9a93b0b23130c279a1e6783ac13ac  port/run-test-suites.test.mjs
 c4e2ad981500d09d8f98fcc30efea6dd0cfc82c331af24e5d96ced5450da85df  port/verify-ported.mjs
 40329ab43ce722b9c78c4d9ffda3e80eadde1f55b94b8f1ffb6c37c91ae0f3e8  port/verify-ported.test.mjs
-ad8a9fa4d2f2a13d7981bbf2f5ec5f031e67a00224b54fc16ffa233ab5472c9a  readme/README.md
+767495e417785cdf6e3b2b206523e79015d00281eb5a026afb29e4c62beb7458  readme/README.md
 8e86c60d1863e19961ffc46c844acbdefafd0b696b81618992e31028cbcc3d3d  schema-atlas/atlas.test.mjs
 9973e3b04fc722a3bd2b58498b9946a0fcbd83cc43c3efdf468179526667cc32  schema-atlas/cli.mjs
 83f8a83f1550a9ad0ff851acb219c68c48be84448c73d9c50d86f6e157895f3f  schema/activation/campaigns.schema.yaml
