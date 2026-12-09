@@ -1,6 +1,14 @@
+<p>
+  <a href="https://brandvoice.archally.pro">
+    <img src="docs/assets/logo.svg" alt="Archally Brandvoice" width="56" height="56">
+  </a>
+</p>
+
 # Archally Brandvoice Schema
 
 YAML-based schema for brand communication strategy modeling - market reality, brand identity, messaging architecture, activation planning, and governance in a single machine-readable format.
+
+**Website:** [brandvoice.archally.pro](https://brandvoice.archally.pro) · [Archally](https://archally.pro)
 
 [![license](https://img.shields.io/npm/l/@archally/brandvoice-schema)](./LICENSE)
 
@@ -450,7 +458,7 @@ This package follows [SemVer](https://semver.org/):
 
 ## Ecosystem
 
-Brandvoice Schema is the open foundation of the [Archally](https://archally.pro) brand strategy platform.
+Brandvoice Schema is the open foundation of the [Archally Brandvoice](https://brandvoice.archally.pro) brand strategy platform (part of [Archally](https://archally.pro)).
 
 **Archally's approach:** One formal model drives everything. Instead of maintaining separate brand books, competitive analyses, campaign briefs, and agency decks - teams build one brandvoice that generators consume to produce strategy reports, competitive maps, messaging matrices, and campaign briefs. The model is the single source of truth.
 
@@ -460,7 +468,7 @@ The schema itself is Apache 2.0-licensed and can be used independently of Archal
 
 ### Archally Pro
 
-The commercial viewer, generators, MCP servers and `bv` CLI are separate products; they do not ship in this repository. Available at [archally.pro](https://archally.pro):
+The commercial viewer, generators, MCP servers and `bv` CLI are separate products; they do not ship in this repository. Available at [brandvoice.archally.pro](https://brandvoice.archally.pro):
 
 | Category | Capabilities |
 |----------|-------------|
