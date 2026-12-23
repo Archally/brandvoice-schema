@@ -5,7 +5,7 @@ evidence:
     type: secondary-research
     date: "2025-11-15"
     source_type: industry-report
-    publisher: "Deloitte Digital"
+    publisher: "Repvale Signal Lab (fictional publisher)"
     summary: >-
       AI-driven fitness personalization increases user engagement by 35-50%
       compared to static programming. Apps with adaptive difficulty see
@@ -19,7 +19,7 @@ evidence:
     type: secondary-research
     date: "2025-09-20"
     source_type: industry-report
-    publisher: "Adjust / Apptopia"
+    publisher: "Cadenvane Metrics (fictional publisher)"
     summary: >-
       Average 30-day retention for fitness apps is 22%. Apps with schedule
       adaptation features retain 38% at 30 days. Primary churn driver is
@@ -33,7 +33,7 @@ evidence:
     type: survey
     date: "2025-08-10"
     source_type: industry-report
-    publisher: "IDC Wearables Quarterly"
+    publisher: "Wristgrove Observatory (fictional publisher)"
     summary: >-
       42% of professionals aged 25-45 own a fitness-capable wearable.
       Among fitness app premium subscribers, wearable ownership is 67%.
@@ -59,7 +59,7 @@ evidence:
     type: secondary-research
     date: "2025-10-05"
     source_type: industry-report
-    publisher: "IHRSA"
+    publisher: "Setmere Coaching Institute (fictional publisher)"
     summary: >-
       Average personal training session costs $65-75 in the US. Most
       clients train 2x/week ($520-600/month). 73% of personal training
@@ -73,7 +73,7 @@ evidence:
     type: secondary-research
     date: "2025-12-01"
     source_type: industry-report
-    publisher: "Grand View Research"
+    publisher: "Wellbrindle Research (fictional publisher)"
     summary: >-
       Corporate wellness market growing at 6.8% CAGR. 58% of employers
       with 500+ employees offer fitness app subsidies. Average per-employee

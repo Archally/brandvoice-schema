@@ -45,6 +45,7 @@ brand_scripts:
       failure: "Another app abandoned after two weeks. Guilt. Starting over. Again."
       success: "Three months of consistent training - not perfect, but unbroken. Strength you can feel."
     evidence_refs: [EVD002]
+    primary_audience_refs: [AUD001]
 
 archetypes:
   - id: ARC001

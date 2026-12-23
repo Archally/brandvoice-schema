@@ -52,7 +52,7 @@ messages:
 
 proof_points:
   - id: PRF001
-    claim: "AI personalization improves workout relevance"
+    claim: "AI personalization increases user engagement"
     evidence: "AI-driven fitness personalization increases user engagement by 35-50% compared to static programming."
     evidence_refs: [EVD001]
 
